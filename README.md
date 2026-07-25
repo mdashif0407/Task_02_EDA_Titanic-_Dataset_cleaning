@@ -1,4 +1,4 @@
-# Task_02_EDA_Titanic_Dataset.
+_EDA_Titanic_Dataset.
 Titanic  dataset  EDA performance .
 Project Description: Briefly describe the purpose of the project, which is performing detailed exploratory data analysis on a real-world dataset (Titanic) to identify trends, missing values, outliers, and relationships among variables.
 
